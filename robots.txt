@@ -1,4 +1,5 @@
-# Working draft with no members yet: keep it out of search engines until launch.
-# At launch: restore "Allow: /" + the Sitemap line, and remove the robots meta tags.
+# Working draft with no members yet: every page carries a noindex tag, which keeps it out of search.
+# Crawling stays allowed so search engines can read that tag (a Disallow here hides it from them).
+# At launch: add the Sitemap line, and remove the robots meta tags.
 User-agent: *
-Disallow: /
+Allow: /
